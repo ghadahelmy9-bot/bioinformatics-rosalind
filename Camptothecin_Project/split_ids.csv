@@ -1,0 +1,580 @@
+sampleId,cancer_type,split
+COLO829_SKIN,Melanoma,test
+5637_URINARY_TRACT,Bladder Carcinoma,train
+RT4_URINARY_TRACT,Bladder Carcinoma,train
+SW780_URINARY_TRACT,Bladder Carcinoma,train
+TCCSUP_URINARY_TRACT,Bladder Carcinoma,train
+C33A_CERVIX,Cervical Carcinoma,train
+42MGBA_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+8MGBA_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,test
+A172_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+GB1_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+T98G_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+YKG1_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,test
+CHAGOK1_LUNG,Other Solid Cancers,train
+CALU3_LUNG,Non-Small Cell Lung Carcinoma,train
+CORL23_LUNG,Non-Small Cell Lung Carcinoma,train
+LK2_LUNG,Squamous Cell Lung Carcinoma,train
+NCIH1437_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH1623_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH1648_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH1650_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH1693_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH1838_LUNG,Non-Small Cell Lung Carcinoma,test
+NCIH2085_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH2170_LUNG,Squamous Cell Lung Carcinoma,test
+NCIH2228_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH2342_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH2347_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH2405_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH661_LUNG,Non-Small Cell Lung Carcinoma,train
+CORL311_LUNG,Small Cell Lung Carcinoma,train
+DMS114_LUNG,Small Cell Lung Carcinoma,train
+DMS273_LUNG,Small Cell Lung Carcinoma,train
+NCIH1048_LUNG,Small Cell Lung Carcinoma,train
+NCIH1092_LUNG,Small Cell Lung Carcinoma,test
+NCIH1694_LUNG,Small Cell Lung Carcinoma,train
+NCIH1963_LUNG,Small Cell Lung Carcinoma,train
+NCIH2029_LUNG,Small Cell Lung Carcinoma,train
+NCIH209_LUNG,Small Cell Lung Carcinoma,train
+NCIH2171_LUNG,Small Cell Lung Carcinoma,test
+NCIH2227_LUNG,Small Cell Lung Carcinoma,train
+NCIH446_LUNG,Small Cell Lung Carcinoma,train
+NCIH526_LUNG,Small Cell Lung Carcinoma,train
+NCIH69_LUNG,Small Cell Lung Carcinoma,train
+NCIH82_LUNG,Small Cell Lung Carcinoma,train
+NCIH2052_PLEURA,Mesothelioma,train
+SKNDZ_AUTONOMIC_GANGLIA,Neuroblastoma,train
+SKNFI_AUTONOMIC_GANGLIA,Neuroblastoma,train
+SBC5_LUNG,Small Cell Lung Carcinoma,train
+SKNSH_AUTONOMIC_GANGLIA,Neuroblastoma,train
+NCIH2030_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH2122_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH1734_LUNG,Non-Small Cell Lung Carcinoma,test
+NCIH650_LUNG,Non-Small Cell Lung Carcinoma,train
+T24_URINARY_TRACT,Bladder Carcinoma,train
+NCIH929_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Plasma Cell Myeloma,train
+SKNAS_AUTONOMIC_GANGLIA,Neuroblastoma,test
+NCIH1299_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH2087_LUNG,Non-Small Cell Lung Carcinoma,train
+UMUC3_URINARY_TRACT,Bladder Carcinoma,train
+SW756_CERVIX,Cervical Carcinoma,test
+NCIH727_LUNG,Other Solid Cancers,train
+CALU6_LUNG,Non-Small Cell Lung Carcinoma,test
+LU65_LUNG,Non-Small Cell Lung Carcinoma,test
+NCIH1355_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH1792_LUNG,Non-Small Cell Lung Carcinoma,train
+SHP77_LUNG,Small Cell Lung Carcinoma,train
+NCIH2009_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH2291_LUNG,Non-Small Cell Lung Carcinoma,train
+SW1573_LUNG,Non-Small Cell Lung Carcinoma,test
+TE5_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,test
+HCC1954_BREAST,Breast Carcinoma,train
+HCC1143_BREAST,Breast Carcinoma,test
+HCC1187_BREAST,Breast Carcinoma,train
+HCC1395_BREAST,Breast Carcinoma,test
+HCC1599_BREAST,Breast Carcinoma,train
+HCC1937_BREAST,Breast Carcinoma,test
+HCC2157_BREAST,Breast Carcinoma,train
+HCC2218_BREAST,Breast Carcinoma,train
+HCC38_BREAST,Breast Carcinoma,train
+BEN_LUNG,Non-Small Cell Lung Carcinoma,train
+BHY_UPPER_AERODIGESTIVE_TRACT,Oral Cavity Carcinoma,train
+CAL12T_LUNG,Non-Small Cell Lung Carcinoma,train
+CAL33_UPPER_AERODIGESTIVE_TRACT,Oral Cavity Carcinoma,train
+DMS79_LUNG,Small Cell Lung Carcinoma,train
+EBC1_LUNG,Squamous Cell Lung Carcinoma,train
+ECGI10_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,train
+EPLC272H_LUNG,Other Solid Cancers,train
+HSC2_UPPER_AERODIGESTIVE_TRACT,Oral Cavity Carcinoma,train
+J82_URINARY_TRACT,Bladder Carcinoma,train
+KNS62_LUNG,Squamous Cell Lung Carcinoma,train
+KP4_PANCREAS,Pancreatic Carcinoma,test
+KYSE140_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,train
+KYSE410_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,train
+KYSE520_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,train
+LCLC103H_LUNG,Non-Small Cell Lung Carcinoma,test
+LXF289_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH1563_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH510_LUNG,Small Cell Lung Carcinoma,train
+SKMM2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Plasma Cell Myeloma,train
+TE15_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,train
+U266B1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Plasma Cell Myeloma,test
+KELLY_AUTONOMIC_GANGLIA,Neuroblastoma,train
+SIMA_AUTONOMIC_GANGLIA,Neuroblastoma,train
+TE1_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,test
+TE10_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,train
+TE8_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,train
+CAPAN1_PANCREAS,Pancreatic Carcinoma,train
+NIHOVCAR3_OVARY,Ovarian Carcinoma,train
+HCT116_LARGE_INTESTINE,Colorectal Carcinoma,test
+HCT15_LARGE_INTESTINE,Colorectal Carcinoma,train
+HL60_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,train
+K562_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Chronic Myelogenous Leukemia,test
+NCIH23_LUNG,Non-Small Cell Lung Carcinoma,test
+NCIH460_LUNG,Non-Small Cell Lung Carcinoma,test
+NCIH522_LUNG,Non-Small Cell Lung Carcinoma,train
+T47D_BREAST,Breast Carcinoma,test
+MCF7_BREAST,Breast Carcinoma,train
+786O_KIDNEY,Kidney Carcinoma,train
+A498_KIDNEY,Kidney Carcinoma,train
+A549_LUNG,Non-Small Cell Lung Carcinoma,train
+ACHN_KIDNEY,Kidney Carcinoma,train
+BT549_BREAST,Breast Carcinoma,train
+SKMEL28_SKIN,Melanoma,train
+SKMEL5_SKIN,Melanoma,train
+HS578T_BREAST,Breast Carcinoma,train
+SKOV3_OVARY,Ovarian Carcinoma,train
+MDAMB231_BREAST,Breast Carcinoma,train
+SW620_LARGE_INTESTINE,Colorectal Carcinoma,test
+CAKI1_KIDNEY,Kidney Carcinoma,train
+RPMI8226_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Plasma Cell Myeloma,train
+IGROV1_OVARY,Ovarian Carcinoma,train
+EKVX_LUNG,Non-Small Cell Lung Carcinoma,train
+HOP62_LUNG,Non-Small Cell Lung Carcinoma,test
+HOP92_LUNG,Non-Small Cell Lung Carcinoma,train
+LOXIMVI_SKIN,Melanoma,train
+UACC62_SKIN,Melanoma,test
+UACC257_SKIN,Melanoma,train
+SNB75_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+U251MG_CENTRAL_NERVOUS_SYSTEM,Glioma,train
+SF539_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+SF295_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+KM12_LARGE_INTESTINE,Colorectal Carcinoma,train
+OVCAR4_OVARY,Ovarian Carcinoma,train
+OVCAR8_OVARY,Ovarian Carcinoma,test
+BHT101_THYROID,Thyroid Gland Carcinoma,train
+AGS_STOMACH,Gastric Carcinoma,train
+ABC1_LUNG,Non-Small Cell Lung Carcinoma,train
+A2058_SKIN,Melanoma,train
+A375_SKIN,Melanoma,train
+8305C_THYROID,Thyroid Gland Carcinoma,train
+647V_URINARY_TRACT,Bladder Carcinoma,train
+639V_URINARY_TRACT,Bladder Carcinoma,test
+697_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Lymphoblastic Leukemia,train
+BT20_BREAST,Breast Carcinoma,train
+A2780_OVARY,Ovarian Carcinoma,train
+CORL105_LUNG,Non-Small Cell Lung Carcinoma,train
+CORL88_LUNG,Small Cell Lung Carcinoma,train
+COLO800_SKIN,Melanoma,train
+COLO792_SKIN,Melanoma,train
+COLO680N_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,train
+COLO679_SKIN,Melanoma,train
+CHP212_AUTONOMIC_GANGLIA,Neuroblastoma,train
+CFPAC1_PANCREAS,Pancreatic Carcinoma,train
+CASKI_CERVIX,Cervical Carcinoma,train
+CAOV3_OVARY,Ovarian Carcinoma,test
+CAL120_BREAST,Breast Carcinoma,train
+CAL62_THYROID,Thyroid Gland Carcinoma,train
+C32_SKIN,Melanoma,test
+DB_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Non-Hodgkin's Lymphoma,train
+DAOY_CENTRAL_NERVOUS_SYSTEM,Other Solid Cancers,train
+D283MED_CENTRAL_NERVOUS_SYSTEM,Other Solid Cancers,train
+DBTRG05MG_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+DEL_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Cell Non-Hodgkin's Lymphoma,train
+DKMG_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+DOTC24510_CERVIX,Cervical Carcinoma,train
+DU4475_BREAST,Breast Carcinoma,train
+ECC10_STOMACH,Gastric Carcinoma,train
+ECC12_STOMACH,Gastric Carcinoma,train
+EFM19_BREAST,Breast Carcinoma,test
+EFO27_OVARY,Ovarian Carcinoma,test
+EM2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Chronic Myelogenous Leukemia,test
+EOL1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,train
+FTC133_THYROID,Thyroid Gland Carcinoma,test
+G361_SKIN,Melanoma,train
+GAMG_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,test
+GCIY_STOMACH,Gastric Carcinoma,train
+GDM1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,train
+GI1_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+GIMEN_AUTONOMIC_GANGLIA,Neuroblastoma,train
+GCT_SOFT_TISSUE,Other Sarcomas,train
+ESS1_ENDOMETRIUM,Other Sarcomas,train
+H4_CENTRAL_NERVOUS_SYSTEM,Glioma,train
+HCC1419_BREAST,Breast Carcinoma,train
+HCC1569_BREAST,Breast Carcinoma,train
+HCC1806_BREAST,Breast Carcinoma,train
+HCC70_BREAST,Breast Carcinoma,train
+HEL_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,test
+HGC27_STOMACH,Gastric Carcinoma,train
+HH_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Cell Non-Hodgkin's Lymphoma,test
+HOS_BONE,Osteosarcoma,train
+HSC3_UPPER_AERODIGESTIVE_TRACT,Oral Cavity Carcinoma,train
+HSC4_UPPER_AERODIGESTIVE_TRACT,Oral Cavity Carcinoma,train
+HT_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Non-Hodgkin's Lymphoma,train
+HT1080_SOFT_TISSUE,Other Sarcomas,train
+HT1197_URINARY_TRACT,Bladder Carcinoma,test
+HT1376_URINARY_TRACT,Bladder Carcinoma,train
+HT144_SKIN,Melanoma,train
+HUH7_LIVER,Hepatocellular Carcinoma,train
+HUTU80_SMALL_INTESTINE,Other Solid Cancers,test
+IGR1_SKIN,Melanoma,train
+IPC298_SKIN,Melanoma,test
+ISTMES1_PLEURA,Mesothelioma,test
+JVM2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Non-Hodgkin's Lymphoma,train
+KALS1_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+KARPAS299_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Cell Non-Hodgkin's Lymphoma,train
+KARPAS422_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Non-Hodgkin's Lymphoma,train
+KASUMI1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,train
+KATOIII_STOMACH,Gastric Carcinoma,train
+KE37_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia,train
+KG1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,train
+KMS12BM_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Plasma Cell Myeloma,test
+KNS42_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+HUPT3_PANCREAS,Pancreatic Carcinoma,train
+HUPT4_PANCREAS,Pancreatic Carcinoma,train
+HT55_LARGE_INTESTINE,Colorectal Carcinoma,test
+HT115_LARGE_INTESTINE,Colorectal Carcinoma,train
+DMS53_LUNG,Small Cell Lung Carcinoma,train
+KU812_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Chronic Myelogenous Leukemia,train
+KU1919_URINARY_TRACT,Bladder Carcinoma,train
+KS1_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+KPNYN_AUTONOMIC_GANGLIA,Neuroblastoma,test
+KYSE150_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,train
+KYSE180_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,train
+KYSE270_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,test
+KYSE450_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,train
+KYSE510_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,train
+L428_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Hodgkin's Lymphoma,train
+L540_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Hodgkin's Lymphoma,test
+LAMA84_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Chronic Myelogenous Leukemia,train
+LOUCY_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia,train
+LOVO_LARGE_INTESTINE,Colorectal Carcinoma,train
+LP1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Plasma Cell Myeloma,train
+LS123_LARGE_INTESTINE,Colorectal Carcinoma,train
+LS411N_LARGE_INTESTINE,Colorectal Carcinoma,train
+LS513_LARGE_INTESTINE,Colorectal Carcinoma,train
+MC116_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Non-Hodgkin's Lymphoma,train
+MDAMB175VII_BREAST,Breast Carcinoma,train
+MDAMB361_BREAST,Breast Carcinoma,train
+MDAMB453_BREAST,Breast Carcinoma,train
+MDAMB468_BREAST,Breast Carcinoma,test
+MELJUSO_SKIN,Melanoma,train
+MEG01_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Chronic Myelogenous Leukemia,train
+MESSA_SOFT_TISSUE,Other Sarcomas,train
+MEWO_SKIN,Melanoma,train
+MFE280_ENDOMETRIUM,Endometrial Carcinoma,train
+MFE296_ENDOMETRIUM,Endometrial Carcinoma,train
+MHHCALL2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Lymphoblastic Leukemia,train
+MHHCALL4_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Lymphoblastic Leukemia,train
+MHHNB11_AUTONOMIC_GANGLIA,Neuroblastoma,train
+MKN1_STOMACH,Gastric Carcinoma,test
+MOLT13_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia,test
+MONOMAC6_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,train
+MPP89_PLEURA,Mesothelioma,train
+MSTO211H_PLEURA,Mesothelioma,train
+MV411_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,test
+NALM6_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Lymphoblastic Leukemia,train
+NCIH508_LARGE_INTESTINE,Colorectal Carcinoma,train
+NCIH520_LUNG,Squamous Cell Lung Carcinoma,train
+SNU1_STOMACH,Gastric Carcinoma,train
+SNU5_STOMACH,Gastric Carcinoma,train
+SNU16_STOMACH,Gastric Carcinoma,train
+NMCG1_CENTRAL_NERVOUS_SYSTEM,Glioma,train
+NOMO1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,train
+NUGC3_STOMACH,Gastric Carcinoma,train
+NCIH747_LARGE_INTESTINE,Colorectal Carcinoma,train
+NCIH716_LARGE_INTESTINE,Colorectal Carcinoma,train
+NCIH596_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH441_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIN87_STOMACH,Gastric Carcinoma,test
+NCIH2452_PLEURA,Mesothelioma,train
+NCIH1793_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH1155_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH1105_LUNG,Small Cell Lung Carcinoma,train
+NCIH1436_LUNG,Small Cell Lung Carcinoma,test
+NCIH28_PLEURA,Mesothelioma,train
+NCIH1581_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH1573_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH1666_LUNG,Non-Small Cell Lung Carcinoma,test
+NCIH1755_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH2081_LUNG,Small Cell Lung Carcinoma,train
+NCIH2196_LUNG,Small Cell Lung Carcinoma,train
+NCIH524_LUNG,Small Cell Lung Carcinoma,test
+ONS76_CENTRAL_NERVOUS_SYSTEM,Other Solid Cancers,train
+OPM2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Plasma Cell Myeloma,train
+OSRC2_KIDNEY,Kidney Carcinoma,train
+P12ICHIKAWA_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia,train
+OC314_OVARY,Ovarian Carcinoma,train
+PF382_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia,train
+RAJI_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Burkitt's Lymphoma,test
+RCM1_LARGE_INTESTINE,Colorectal Carcinoma,test
+RD_SOFT_TISSUE,Rhabdomyosarcoma,train
+REH_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Lymphoblastic Leukemia,test
+RKO_LARGE_INTESTINE,Colorectal Carcinoma,train
+RMGI_OVARY,Ovarian Carcinoma,train
+RPMI8402_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia,train
+RS411_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Lymphoblastic Leukemia,train
+RT112_URINARY_TRACT,Bladder Carcinoma,train
+RVH421_SKIN,Melanoma,train
+SAOS2_BONE,Osteosarcoma,train
+SCC9_UPPER_AERODIGESTIVE_TRACT,Oral Cavity Carcinoma,train
+SF126_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+SH4_SKIN,Melanoma,train
+SIGM5_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,train
+SJSA1_BONE,Osteosarcoma,train
+SKCO1_LARGE_INTESTINE,Colorectal Carcinoma,train
+SKLMS1_SOFT_TISSUE,Other Sarcomas,train
+SKLU1_LUNG,Non-Small Cell Lung Carcinoma,train
+SKMEL1_SKIN,Melanoma,train
+SKMEL3_SKIN,Melanoma,train
+SKMEL24_SKIN,Melanoma,test
+SKMEL30_SKIN,Melanoma,train
+SKMEL31_SKIN,Melanoma,train
+SKMES1_LUNG,Squamous Cell Lung Carcinoma,train
+SKPNDW_BONE,Other Solid Cancers,train
+SKUT1_SOFT_TISSUE,Other Sarcomas,train
+SNU387_LIVER,Hepatocellular Carcinoma,train
+SNU423_LIVER,Hepatocellular Carcinoma,test
+SNU449_LIVER,Hepatocellular Carcinoma,train
+SUDHL1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Cell Non-Hodgkin's Lymphoma,train
+SUPT1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia,train
+SW13_ADRENAL_CORTEX,Other Solid Cancers,train
+SW1088_CENTRAL_NERVOUS_SYSTEM,Glioma,train
+SW1116_LARGE_INTESTINE,Colorectal Carcinoma,train
+SW1417_LARGE_INTESTINE,Colorectal Carcinoma,train
+SW1463_LARGE_INTESTINE,Colorectal Carcinoma,train
+SW1710_URINARY_TRACT,Bladder Carcinoma,train
+SW1783_CENTRAL_NERVOUS_SYSTEM,Glioma,test
+SW48_LARGE_INTESTINE,Colorectal Carcinoma,train
+SW837_LARGE_INTESTINE,Colorectal Carcinoma,train
+SW948_LARGE_INTESTINE,Colorectal Carcinoma,train
+T84_LARGE_INTESTINE,Colorectal Carcinoma,train
+TGBC11TKB_STOMACH,Gastric Carcinoma,train
+TYKNU_OVARY,Ovarian Carcinoma,train
+U2OS_BONE,Osteosarcoma,test
+UACC893_BREAST,Breast Carcinoma,train
+VMRCRCZ_KIDNEY,Kidney Carcinoma,train
+YAPC_PANCREAS,Pancreatic Carcinoma,train
+YH13_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+ZR7530_BREAST,Breast Carcinoma,train
+RCC10RGB_KIDNEY,Kidney Carcinoma,train
+KURAMOCHI_OVARY,Ovarian Carcinoma,test
+KMH2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Hodgkin's Lymphoma,train
+OE19_OESOPHAGUS,Esophageal Carcinoma,train
+NCIH838_LUNG,Non-Small Cell Lung Carcinoma,test
+PSN1_PANCREAS,Pancreatic Carcinoma,train
+OAW42_OVARY,Ovarian Carcinoma,train
+OE33_OESOPHAGUS,Esophageal Carcinoma,train
+CW2_LARGE_INTESTINE,Colorectal Carcinoma,train
+CHP126_AUTONOMIC_GANGLIA,Neuroblastoma,train
+COLO678_LARGE_INTESTINE,Colorectal Carcinoma,train
+COLO684_ENDOMETRIUM,Endometrial Carcinoma,train
+COLO668_LUNG,Small Cell Lung Carcinoma,train
+BFTC909_KIDNEY,Kidney Carcinoma,train
+C2BBE1_LARGE_INTESTINE,Colorectal Carcinoma,test
+SCC25_UPPER_AERODIGESTIVE_TRACT,Oral Cavity Carcinoma,test
+CA46_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Burkitt's Lymphoma,train
+AU565_BREAST,Breast Carcinoma,test
+BL41_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Burkitt's Lymphoma,train
+BV173_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Chronic Myelogenous Leukemia,train
+IALM_LUNG,Non-Small Cell Lung Carcinoma,train
+AN3CA_ENDOMETRIUM,Endometrial Carcinoma,train
+A204_SOFT_TISSUE,Rhabdomyosarcoma,train
+A427_LUNG,Non-Small Cell Lung Carcinoma,train
+CAL851_BREAST,Breast Carcinoma,train
+RL_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Non-Hodgkin's Lymphoma,train
+NCIH146_LUNG,Small Cell Lung Carcinoma,train
+NCIH1651_LUNG,Non-Small Cell Lung Carcinoma,test
+RPMI7951_SKIN,Melanoma,train
+SCC4_UPPER_AERODIGESTIVE_TRACT,Oral Cavity Carcinoma,train
+SNUC1_LARGE_INTESTINE,Colorectal Carcinoma,train
+ST486_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Burkitt's Lymphoma,train
+SW1990_PANCREAS,Pancreatic Carcinoma,train
+UACC812_BREAST,Breast Carcinoma,train
+SCC15_UPPER_AERODIGESTIVE_TRACT,Oral Cavity Carcinoma,test
+CAL27_UPPER_AERODIGESTIVE_TRACT,Oral Cavity Carcinoma,test
+A704_KIDNEY,Kidney Carcinoma,test
+A101D_SKIN,Melanoma,test
+769P_KIDNEY,Kidney Carcinoma,train
+2313287_STOMACH,Gastric Carcinoma,train
+BFTC905_URINARY_TRACT,Bladder Carcinoma,train
+CAL51_BREAST,Breast Carcinoma,train
+RERFLCMS_LUNG,Non-Small Cell Lung Carcinoma,train
+AM38_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,test
+A4FUK_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Lymphoblastic Leukemia,test
+A3KAW_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Non-Hodgkin's Lymphoma,train
+CORL279_LUNG,Small Cell Lung Carcinoma,train
+CAS1_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+OCIAML2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,test
+CMLT1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Chronic Myelogenous Leukemia,train
+CAL54_KIDNEY,Kidney Carcinoma,train
+EFO21_OVARY,Ovarian Carcinoma,train
+LS1034_LARGE_INTESTINE,Colorectal Carcinoma,train
+8505C_THYROID,Thyroid Gland Carcinoma,test
+CAL148_BREAST,Breast Carcinoma,train
+HDLM2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Hodgkin's Lymphoma,train
+KLE_ENDOMETRIUM,Endometrial Carcinoma,train
+KPNRTBM1_AUTONOMIC_GANGLIA,Neuroblastoma,train
+L363_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Plasma Cell Myeloma,train
+MDAMB415_BREAST,Breast Carcinoma,test
+NCIH1975_LUNG,Non-Small Cell Lung Carcinoma,train
+TE441T_SOFT_TISSUE,Rhabdomyosarcoma,train
+NCIH810_LUNG,Non-Small Cell Lung Carcinoma,train
+PANC0327_PANCREAS,Pancreatic Carcinoma,test
+PANC0813_PANCREAS,Pancreatic Carcinoma,train
+PANC1005_PANCREAS,Pancreatic Carcinoma,train
+RL952_ENDOMETRIUM,Endometrial Carcinoma,test
+SIHA_CERVIX,Cervical Carcinoma,train
+TT_THYROID,Thyroid Gland Carcinoma,train
+TE9_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,train
+TE11_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,train
+TE6_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,train
+BT474_BREAST,Breast Carcinoma,train
+OAW28_OVARY,Ovarian Carcinoma,train
+LCLC97TM1_LUNG,Non-Small Cell Lung Carcinoma,train
+CAMA1_BREAST,Breast Carcinoma,train
+CAOV4_OVARY,Ovarian Carcinoma,train
+BT483_BREAST,Breast Carcinoma,train
+NB1_AUTONOMIC_GANGLIA,Neuroblastoma,test
+RH18_SOFT_TISSUE,Rhabdomyosarcoma,train
+JURKAT_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia,train
+LS180_LARGE_INTESTINE,Colorectal Carcinoma,train
+BICR22_UPPER_AERODIGESTIVE_TRACT,Oral Cavity Carcinoma,train
+BICR78_UPPER_AERODIGESTIVE_TRACT,Oral Cavity Carcinoma,train
+CCK81_LARGE_INTESTINE,Colorectal Carcinoma,train
+COLO783_SKIN,Melanoma,train
+EN_ENDOMETRIUM,Endometrial Carcinoma,train
+FUOV1_OVARY,Ovarian Carcinoma,train
+HARA_LUNG,Squamous Cell Lung Carcinoma,train
+HCC15_LUNG,Squamous Cell Lung Carcinoma,train
+HCC366_LUNG,Non-Small Cell Lung Carcinoma,test
+HCC44_LUNG,Non-Small Cell Lung Carcinoma,train
+HCC827_LUNG,Non-Small Cell Lung Carcinoma,train
+HEP3B217_LIVER,Hepatocellular Carcinoma,train
+HS683_CENTRAL_NERVOUS_SYSTEM,Glioma,train
+HS746T_STOMACH,Gastric Carcinoma,train
+IGR37_SKIN,Melanoma,train
+IM95_STOMACH,Gastric Carcinoma,train
+JHH2_LIVER,Hepatocellular Carcinoma,train
+JHH6_LIVER,Hepatocellular Carcinoma,train
+JHH7_LIVER,Hepatocellular Carcinoma,train
+LN18_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+LN229_CENTRAL_NERVOUS_SYSTEM,Glioblastoma,train
+MDAMB436_BREAST,Breast Carcinoma,train
+MDST8_LARGE_INTESTINE,Colorectal Carcinoma,train
+MFE319_ENDOMETRIUM,Endometrial Carcinoma,train
+ML1_THYROID,Thyroid Gland Carcinoma,train
+MS751_CERVIX,Cervical Carcinoma,train
+NCIH1836_LUNG,Small Cell Lung Carcinoma,test
+NCIH1869_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH1915_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH1944_LUNG,Non-Small Cell Lung Carcinoma,test
+NCIH196_LUNG,Small Cell Lung Carcinoma,test
+NCIH2023_LUNG,Squamous Cell Lung Carcinoma,train
+NCIH211_LUNG,Small Cell Lung Carcinoma,train
+NCIH3122_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH647_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH841_LUNG,Small Cell Lung Carcinoma,train
+OV90_OVARY,Ovarian Carcinoma,train
+OVISE_OVARY,Ovarian Carcinoma,train
+OVKATE_OVARY,Ovarian Carcinoma,train
+PATU8988T_PANCREAS,Pancreatic Carcinoma,test
+PECAPJ15_UPPER_AERODIGESTIVE_TRACT,Oral Cavity Carcinoma,train
+RERFGC1B_STOMACH,Gastric Carcinoma,test
+RH41_SOFT_TISSUE,Rhabdomyosarcoma,test
+SISO_CERVIX,Cervical Carcinoma,test
+SNU398_LIVER,Hepatocellular Carcinoma,train
+SU8686_PANCREAS,Pancreatic Carcinoma,train
+SUIT2_PANCREAS,Pancreatic Carcinoma,train
+TOV21G_OVARY,Ovarian Carcinoma,test
+TT2609C02_THYROID,Thyroid Gland Carcinoma,train
+VMRCRCW_KIDNEY,Kidney Carcinoma,test
+SUPB15_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Lymphoblastic Leukemia,train
+OCIAML3_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,train
+BICR31_UPPER_AERODIGESTIVE_TRACT,Oral Cavity Carcinoma,train
+CAL29_URINARY_TRACT,Bladder Carcinoma,test
+CL11_LARGE_INTESTINE,Colorectal Carcinoma,train
+DANG_PANCREAS,Pancreatic Carcinoma,train
+EFM192A_BREAST,Breast Carcinoma,train
+FU97_STOMACH,Gastric Carcinoma,train
+G292CLONEA141B1_BONE,Osteosarcoma,train
+HCC1428_BREAST,Breast Carcinoma,train
+HCC78_LUNG,Non-Small Cell Lung Carcinoma,train
+HDQP1_BREAST,Breast Carcinoma,train
+ALLSIL_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia,test
+AMO1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Plasma Cell Myeloma,train
+CORL95_LUNG,Small Cell Lung Carcinoma,train
+DND41_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Lymphoblastic Leukemia,train
+EJM_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Plasma Cell Myeloma,test
+HELA_CERVIX,Cervical Carcinoma,train
+HPAC_PANCREAS,Pancreatic Carcinoma,train
+HS939T_SKIN,Melanoma,train
+HUH1_LIVER,Hepatocellular Carcinoma,test
+JIMT1_BREAST,Breast Carcinoma,train
+KMRC1_KIDNEY,Kidney Carcinoma,test
+KMRC20_KIDNEY,Kidney Carcinoma,train
+KP2_PANCREAS,Pancreatic Carcinoma,train
+KP3_PANCREAS,Pancreatic Carcinoma,train
+LOUNH91_LUNG,Squamous Cell Lung Carcinoma,train
+NCIH1435_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH1568_LUNG,Non-Small Cell Lung Carcinoma,test
+NCIH1781_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH2110_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH2172_LUNG,Non-Small Cell Lung Carcinoma,train
+NCIH2444_LUNG,Non-Small Cell Lung Carcinoma,train
+NUGC4_STOMACH,Gastric Carcinoma,train
+OCUM1_STOMACH,Gastric Carcinoma,test
+OE21_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,train
+OVTOKO_OVARY,Ovarian Carcinoma,train
+PANC0203_PANCREAS,Pancreatic Carcinoma,train
+PANC0403_PANCREAS,Pancreatic Carcinoma,train
+PATU8902_PANCREAS,Pancreatic Carcinoma,test
+QGP1_PANCREAS,Other Solid Cancers,test
+RERFLCKJ_LUNG,Non-Small Cell Lung Carcinoma,train
+RERFLCSQ1_LUNG,Squamous Cell Lung Carcinoma,train
+RKN_SOFT_TISSUE,Other Sarcomas,test
+SW1271_LUNG,Small Cell Lung Carcinoma,test
+TT_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,test
+TOV112D_OVARY,Ovarian Carcinoma,train
+GA10_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Burkitt's Lymphoma,train
+GRANTA519_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Non-Hodgkin's Lymphoma,train
+HCC1500_BREAST,Breast Carcinoma,test
+HCC33_LUNG,Small Cell Lung Carcinoma,train
+NB4_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,train
+JEKO1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Non-Hodgkin's Lymphoma,test
+JJN3_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Plasma Cell Myeloma,train
+JM1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Lymphoblastic Leukemia,train
+JURLMK1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Chronic Myelogenous Leukemia,train
+KARPAS620_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Plasma Cell Myeloma,train
+KCL22_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Chronic Myelogenous Leukemia,train
+KOPN8_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Lymphoblastic Leukemia,train
+L1236_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Hodgkin's Lymphoma,train
+ME1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,train
+MOLM13_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,train
+MOLM16_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,train
+MOLP8_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Plasma Cell Myeloma,train
+NCIH1341_LUNG,Small Cell Lung Carcinoma,test
+NCIH1876_LUNG,Small Cell Lung Carcinoma,train
+NCIH2066_LUNG,Squamous Cell Lung Carcinoma,test
+NUDUL1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Non-Hodgkin's Lymphoma,train
+OCIAML5_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,test
+OCIM1_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,train
+PL21_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Acute Myeloid Leukemia,train
+RCHACV_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Lymphoblastic Leukemia,train
+SUDHL10_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Non-Hodgkin's Lymphoma,train
+SUDHL4_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Non-Hodgkin's Lymphoma,test
+SUDHL5_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Non-Hodgkin's Lymphoma,test
+SUDHL6_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Non-Hodgkin's Lymphoma,train
+SUDHL8_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Non-Hodgkin's Lymphoma,train
+SUPM2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,T-Cell Non-Hodgkin's Lymphoma,train
+WSUDLCL2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,B-Cell Non-Hodgkin's Lymphoma,train
+JHOS2_OVARY,Ovarian Carcinoma,train
+JHOS4_OVARY,Ovarian Carcinoma,train
+OV7_OVARY,Ovarian Carcinoma,train
+OV17R_OVARY,Ovarian Carcinoma,test
+OV56_OVARY,Ovarian Carcinoma,train
+OVK18_OVARY,Ovarian Carcinoma,train
+FLO1_OESOPHAGUS,Esophageal Carcinoma,test
+OACM51_OESOPHAGUS,Esophageal Carcinoma,train
+ESO26_OESOPHAGUS,Esophageal Carcinoma,train
+TE4_OESOPHAGUS,Esophageal Squamous Cell Carcinoma,train
+KMS11_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Plasma Cell Myeloma,train
+MM1S_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Plasma Cell Myeloma,train
+SNU1040_LARGE_INTESTINE,Colorectal Carcinoma,train
+SNU175_LARGE_INTESTINE,Colorectal Carcinoma,train
+SNU283_LARGE_INTESTINE,Colorectal Carcinoma,test
+SNU407_LARGE_INTESTINE,Colorectal Carcinoma,train
+SNU61_LARGE_INTESTINE,Colorectal Carcinoma,train
+SNU81_LARGE_INTESTINE,Colorectal Carcinoma,test
+SNUC5_LARGE_INTESTINE,Colorectal Carcinoma,test
