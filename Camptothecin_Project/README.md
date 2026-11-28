@@ -26,7 +26,7 @@ We compare cancer-type-only ridge regression with ridge regression using cancer 
 - [CCLE Broad 2019 expression](https://www.cbioportal.org/study/summary?id=ccle_broad_2019), RNA-seq expression in RPKM.
 - [GDSC2 fitted dose response, Release 8.5](https://cog.sanger.ac.uk/cancerrxgene/GDSC_release8.5/GDSC2_fitted_dose_response_27Oct23.xlsx), camptothecin records.
 
-The team’s pre-matched input archive is supplied separately. The public source links identify the upstream data releases. The notebook checks the matched input IDs and checksums. The raw files and large cleaned expression matrix are distributed separately from these repository materials.
+The team’s pre-matched input archive is supplied separately. The public source links identify the upstream data releases. The notebook checks matched cell-line IDs and records input checksums in reproducibility.json. The raw files and large cleaned expression matrix are distributed separately from these repository materials.
 
 ## Main verification targets
 
