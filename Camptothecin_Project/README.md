@@ -12,6 +12,7 @@ We compare cancer-type-only ridge regression with ridge regression using cancer 
 - `reproducibility.json` records software versions, model settings, seeds and source-file hashes from the verification run.
 - `training_ids.csv` and `split_ids.csv` record the shared partition.
 - `results/` contains selected outputs from the verification run.
+- `environment.yml` specifies the analysis package versions for local setup.
 
 ## Run in Colab
 
