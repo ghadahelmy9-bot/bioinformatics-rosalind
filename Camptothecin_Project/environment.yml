@@ -1,0 +1,21 @@
+# Analysis package versions from reproducibility.json.
+# Notebook support packages resolve during installation.
+name: camptothecin-project
+channels:
+- conda-forge
+dependencies:
+- python=3.12.14
+- pip
+- pip:
+  - numpy==2.3.5
+  - pandas==2.2.3
+  - scikit-learn==1.8.0
+  - scipy==1.17.0
+  - matplotlib==3.10.8
+  - umap-learn==0.5.12
+  - seaborn==0.13.2
+  - plotly==7.1.0
+  - statsmodels==0.15.0
+  - ipykernel
+  - nbformat
+  - threadpoolctl
